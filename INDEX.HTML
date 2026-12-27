@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Profile</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>My Personal Profile</h1>
+        <p>Welcome to my personal website!</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+
+            <img src="profile.jpeg" alt="My profile photograph">
+
+            <p>
+                Hello! My name is Ashirbad Behera.
+                I am a B.Tech Computer Science student.
+                I am interested in programming, web development
+                and learning new technologies.
+            </p>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education">
+            <h2>My Education</h2>
+
+            <div class="info">
+                <h3>College</h3>
+                <p>KIIT University</p>
+
+                <h3>Course</h3>
+                <p>Bachelor of Technology (B.Tech)</p>
+
+                <h3>Branch</h3>
+                <p>Computer Science and Engineering</p>
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form>
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password"
+                       minlength="6" placeholder="Minimum 6 characters"
+                       required>
+
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob" required>
+
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="message"
+                          placeholder="Write something..." required></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Ashirbad Behera. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
